@@ -91,7 +91,7 @@ streamlit run app.py
 
 For collaborations, feedback, or questions, feel free to reach out:
 
-- 📧 **Email:** nvinnako2@gitam.in  
+- 📧 **Email:** psiripur@gitam.in  
 - 🔗 **LinkedIn:** [linkedin.com/in/praharsha-siripurapu](https://www.linkedin.com/in/praharsha-siripurapu-0416b332a/)
 
 ---
