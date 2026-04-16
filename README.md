@@ -1,5 +1,5 @@
 # 🐾 Multi-Class Animal Recognition Using CNN + Streamlit  
-**Author:** Nitish Raj Vinnakota | 🔗 [LinkedIn](https://linkedin.com/in/vnr-nitish)  
+**Author:** Praharsha Siripurapu | 🔗 [LinkedIn]([https://linkedin.com/in/vnr-nitish](https://www.linkedin.com/in/praharsha-siripurapu-0416b332a/))  
 
 ---
 
@@ -92,7 +92,7 @@ streamlit run app.py
 For collaborations, feedback, or questions, feel free to reach out:
 
 - 📧 **Email:** nvinnako2@gitam.in  
-- 🔗 **LinkedIn:** [linkedin.com/in/vnr-nitish](https://linkedin.com/in/vnr-nitish)
+- 🔗 **LinkedIn:** [linkedin.com/in/praharsha-siripurapu](https://www.linkedin.com/in/praharsha-siripurapu-0416b332a/)
 
 ---
 
